@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-09",
+ "no": 2,
+ "level": "medium",
+ "lang": "pt",
+ "theme_line": "Dados, dragões e masmorras",
+ "words": [
+  {
+   "w": "PORTA",
+   "r": 0,
+   "c": 8,
+   "d": "A",
+   "clue": "Passagem entre dois cômodos",
+   "num": 1
+  },
+  {
+   "w": "OLHO",
+   "r": 0,
+   "c": 9,
+   "d": "D",
+   "clue": "Com ele o herói enxerga o caminho",
+   "num": 2
+  },
+  {
+   "w": "CAMINHO",
+   "r": 2,
+   "c": 4,
+   "d": "A",
+   "clue": "Rota que o herói percorre",
+   "num": 3
+  },
+  {
+   "w": "MASMORRA",
+   "r": 2,
+   "c": 6,
+   "d": "D",
+   "clue": "Local escuro e perigoso onde aventureiros enfrentam monstros",
+   "num": 4
+  },
+  {
+   "w": "FEITICO",
+   "r": 3,
+   "c": 0,
+   "d": "D",
+   "clue": "Encantamento lançado pelo mago",
+   "num": 5
+  },
+  {
+   "w": "NAVIO",
+   "r": 3,
+   "c": 11,
+   "d": "D",
+   "clue": "Embarcação que navega pelo mar",
+   "num": 6
+  },
+  {
+   "w": "VIDA",
+   "r": 3,
+   "c": 13,
+   "d": "D",
+   "clue": "O que a poção recupera",
+   "num": 7
+  },
+  {
+   "w": "DRAGAO",
+   "r": 4,
+   "c": 3,
+   "d": "D",
+   "clue": "Criatura alada que cospe fogo e guarda tesouros",
+   "num": 8
+  },
+  {
+   "w": "MAGIA",
+   "r": 4,
+   "c": 10,
+   "d": "A",
+   "clue": "Poder lançado com gestos e palavras arcanas",
+   "num": 9
+  },
+  {
+   "w": "REI",
+   "r": 5,
+   "c": 9,
+   "d": "D",
+   "clue": "Quem governa o reino",
+   "num": 10
+  },
+  {
+   "w": "GUERREIRO",
+   "r": 7,
+   "c": 3,
+   "d": "A",
+   "clue": "Classe que luta na linha de frente",
+   "num": 11
+  },
+  {
+   "w": "ELFOS",
+   "r": 7,
+   "c": 8,
+   "d": "D",
+   "clue": "Povo de orelhas pontudas das florestas",
+   "num": 12
+  },
+  {
+   "w": "CASA",
+   "r": 8,
+   "c": 0,
+   "d": "A",
+   "clue": "Onde mora o herói entre aventuras",
+   "num": 13
+  },
+  {
+   "w": "FASE",
+   "r": 9,
+   "c": 8,
+   "d": "A",
+   "clue": "Etapa de um jogo",
+   "num": 14
+  },
+  {
+   "w": "MESA",
+   "r": 11,
+   "c": 6,
+   "d": "A",
+   "clue": "Móvel onde rola a sessão de RPG",
+   "num": 15
+  },
+  {
+   "w": "MAR",
+   "r": 11,
+   "c": 6,
+   "d": "D",
+   "clue": "Grande extensão de água salgada",
+   "num": 15
+  }
+ ]
+}

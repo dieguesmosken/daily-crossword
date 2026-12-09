@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-08",
+ "no": 1,
+ "level": "medium",
+ "lang": "en",
+ "theme_line": "Sniffing Out the Answers",
+ "words": [
+  {
+   "w": "COMMISSION",
+   "r": 5,
+   "c": 2,
+   "d": "A",
+   "num": 10,
+   "clue": "Custom artwork you pay an artist to create for you"
+  },
+  {
+   "w": "CONVENTION",
+   "r": 3,
+   "c": 11,
+   "d": "D",
+   "num": 7,
+   "clue": "Weekend gathering where fursuiters and fans meet up"
+  },
+  {
+   "w": "MOUNTAIN",
+   "r": 9,
+   "c": 7,
+   "d": "A",
+   "num": 12,
+   "clue": "Everest is the tallest one on Earth"
+  },
+  {
+   "w": "CAMPING",
+   "r": 5,
+   "c": 2,
+   "d": "D",
+   "num": 10,
+   "clue": "Sleeping out in a tent under the stars"
+  },
+  {
+   "w": "JOURNEY",
+   "r": 8,
+   "c": 8,
+   "d": "D",
+   "num": 11,
+   "clue": "A long trip, or the story of getting there"
+  },
+  {
+   "w": "DUNGEON",
+   "r": 10,
+   "c": 0,
+   "d": "A",
+   "num": 13,
+   "clue": "Underground cells where RPG parties battle monsters"
+  },
+  {
+   "w": "MYSTERY",
+   "r": 14,
+   "c": 7,
+   "d": "A",
+   "num": 15,
+   "clue": "A puzzle with clues but no answer key"
+  },
+  {
+   "w": "FURSUIT",
+   "r": 4,
+   "c": 13,
+   "d": "D",
+   "num": 8,
+   "clue": "Full-body animal costume with a big foam head"
+  },
+  {
+   "w": "FURSONA",
+   "r": 12,
+   "c": 3,
+   "d": "A",
+   "num": 14,
+   "clue": "Original animal character a furry fan creates as an alter ego"
+  },
+  {
+   "w": "ISLAND",
+   "r": 5,
+   "c": 0,
+   "d": "D",
+   "num": 9,
+   "clue": "Land with water on every side"
+  },
+  {
+   "w": "KNIGHT",
+   "r": 3,
+   "c": 6,
+   "d": "D",
+   "num": 6,
+   "clue": "Armored warrior with a sword and a code of honor"
+  },
+  {
+   "w": "ANTHRO",
+   "r": 0,
+   "c": 3,
+   "d": "D",
+   "num": 2,
+   "clue": "Fan-speak shorthand for a humanlike animal character"
+  },
+  {
+   "w": "GUITAR",
+   "r": 2,
+   "c": 0,
+   "d": "A",
+   "num": 5,
+   "clue": "Six-string instrument you strum or pick"
+  },
+  {
+   "w": "ARTIST",
+   "r": 1,
+   "c": 8,
+   "d": "D",
+   "num": 4,
+   "clue": "Person who draws, paints or sculpts"
+  },
+  {
+   "w": "WATER",
+   "r": 0,
+   "c": 2,
+   "d": "A",
+   "num": 1,
+   "clue": "It fills rivers, lakes and glasses"
+  },
+  {
+   "w": "BADGE",
+   "r": 1,
+   "c": 7,
+   "d": "A",
+   "num": 3,
+   "clue": "Lanyard card that says who you are at an event"
+  }
+ ]
+}

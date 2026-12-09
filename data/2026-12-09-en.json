@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-09",
+ "no": 2,
+ "level": "medium",
+ "lang": "en",
+ "theme_line": "Roll for initiative!",
+ "words": [
+  {
+   "w": "LIGHT",
+   "r": 1,
+   "c": 8,
+   "d": "A",
+   "clue": "What keeps darkness away",
+   "num": 1
+  },
+  {
+   "w": "TRAIN",
+   "r": 1,
+   "c": 12,
+   "d": "D",
+   "clue": "It runs on rails",
+   "num": 2
+  },
+  {
+   "w": "HEART",
+   "r": 3,
+   "c": 3,
+   "d": "D",
+   "clue": "Symbol of health and life",
+   "num": 3
+  },
+  {
+   "w": "STAR",
+   "r": 3,
+   "c": 10,
+   "d": "A",
+   "clue": "Twinkling light in the night sky",
+   "num": 4
+  },
+  {
+   "w": "STONE",
+   "r": 3,
+   "c": 10,
+   "d": "D",
+   "clue": "Hard material of the dungeon floor",
+   "num": 4
+  },
+  {
+   "w": "DRAGON",
+   "r": 5,
+   "c": 1,
+   "d": "A",
+   "clue": "Fire-breathing winged beast guarding treasure",
+   "num": 5
+  },
+  {
+   "w": "MOON",
+   "r": 5,
+   "c": 9,
+   "d": "A",
+   "clue": "It shines in the night sky",
+   "num": 6
+  },
+  {
+   "w": "TREASURE",
+   "r": 7,
+   "c": 3,
+   "d": "A",
+   "clue": "Reward hidden at the end of the dungeon",
+   "num": 7
+  },
+  {
+   "w": "SEA",
+   "r": 7,
+   "c": 7,
+   "d": "D",
+   "clue": "Great expanse of salt water",
+   "num": 8
+  },
+  {
+   "w": "VILLAIN",
+   "r": 9,
+   "c": 3,
+   "d": "A",
+   "clue": "The great evil of the story",
+   "num": 9
+  },
+  {
+   "w": "LEVEL",
+   "r": 9,
+   "c": 5,
+   "d": "D",
+   "clue": "Measure of power that rises with experience",
+   "num": 10
+  },
+  {
+   "w": "ISLAND",
+   "r": 9,
+   "c": 8,
+   "d": "D",
+   "clue": "Land surrounded by water",
+   "num": 11
+  },
+  {
+   "w": "SPELL",
+   "r": 10,
+   "c": 2,
+   "d": "D",
+   "clue": "Enchantment cast by the mage",
+   "num": 12
+  },
+  {
+   "w": "DICE",
+   "r": 11,
+   "c": 10,
+   "d": "D",
+   "clue": "Cubes that decide the hero's fate",
+   "num": 13
+  },
+  {
+   "w": "ELVES",
+   "r": 12,
+   "c": 2,
+   "d": "A",
+   "clue": "Pointy-eared folk of the forests",
+   "num": 14
+  },
+  {
+   "w": "DREAM",
+   "r": 14,
+   "c": 8,
+   "d": "A",
+   "clue": "What you see while sleeping",
+   "num": 15
+  }
+ ]
+}

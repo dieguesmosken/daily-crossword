@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-08",
+ "no": 1,
+ "level": "medium",
+ "theme_line": "Farejando as Respostas",
+ "words": [
+  {
+   "w": "CAO",
+   "r": 0,
+   "c": 8,
+   "d": "D",
+   "num": 1,
+   "clue": "Melhor amigo do homem, também em versão fursona"
+  },
+  {
+   "w": "COMISSAO",
+   "r": 1,
+   "c": 2,
+   "d": "A",
+   "num": 2,
+   "clue": "Encomenda de arte sob medida para a fursona de alguém"
+  },
+  {
+   "w": "CONVENCAO",
+   "r": 1,
+   "c": 2,
+   "d": "D",
+   "num": 2,
+   "clue": "Encontro grande de fãs, com painéis, estandes e desfile de fursuits"
+  },
+  {
+   "w": "FANTASMA",
+   "r": 3,
+   "c": 0,
+   "d": "A",
+   "num": 3,
+   "clue": "Quem assombra a casa e nunca paga aluguel?"
+  },
+  {
+   "w": "MISTERIO",
+   "r": 4,
+   "c": 9,
+   "d": "D",
+   "num": 4,
+   "clue": "Caso que intriga e pede solução"
+  },
+  {
+   "w": "MASMORRA",
+   "r": 4,
+   "c": 12,
+   "d": "D",
+   "num": 5,
+   "clue": "Calabouço de castelo onde o herói começa a aventura"
+  },
+  {
+   "w": "ARTISTA",
+   "r": 4,
+   "c": 14,
+   "d": "D",
+   "num": 6,
+   "clue": "Quem transforma a fursona em desenho, por encomenda"
+  },
+  {
+   "w": "CAVALEIRO",
+   "r": 5,
+   "c": 4,
+   "d": "D",
+   "num": 7,
+   "clue": "Ele monta, luta e jura lealdade — de armadura e tudo"
+  },
+  {
+   "w": "PATA",
+   "r": 5,
+   "c": 7,
+   "d": "D",
+   "num": 8,
+   "clue": "Com ela, o furry cumprimenta com um aperto"
+  },
+  {
+   "w": "ILHA",
+   "r": 5,
+   "c": 9,
+   "d": "A",
+   "num": 9,
+   "clue": "___ de Páscoa, no Pacífico"
+  },
+  {
+   "w": "MONTANHA",
+   "r": 6,
+   "c": 0,
+   "d": "A",
+   "num": 10,
+   "clue": "___-russa, brinquedo de parque"
+  },
+  {
+   "w": "JORNADA",
+   "r": 8,
+   "c": 0,
+   "d": "D",
+   "num": 11,
+   "clue": "___ nas Estrelas, saga de ficção científica"
+  },
+  {
+   "w": "ACAMPAMENTO",
+   "r": 8,
+   "c": 2,
+   "d": "A",
+   "num": 12,
+   "clue": "O Furcamp é um, com barracas, trilhas e muitos furries"
+  },
+  {
+   "w": "GUITARRA",
+   "r": 10,
+   "c": 7,
+   "d": "A",
+   "num": 13,
+   "clue": "Ela tem braço, corpo e cordas, mas não é gente?"
+  },
+  {
+   "w": "ANTHROCON",
+   "r": 12,
+   "c": 0,
+   "d": "A",
+   "num": 14,
+   "clue": "Uma das maiores convenções furry do mundo, em Pittsburgh"
+  },
+  {
+   "w": "AGUA",
+   "r": 14,
+   "c": 0,
+   "d": "A",
+   "num": 15,
+   "clue": "___ de coco, bebida da praia"
+  }
+ ],
+ "lang": "pt"
+}
