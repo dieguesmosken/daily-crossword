@@ -1,22 +1,19 @@
 /* Configuração do Firebase (Firestore) — dados compartilhados do site.
  *
- * COMO PREENCHER:
- *  1. Crie um projeto no Firebase Console (https://console.firebase.google.com).
- *  2. Em "Project settings" > "Your apps" > Web app, copie o firebaseConfig.
- *  3. Cole os valores abaixo, substituindo os placeholders.
- *  4. No Firestore, crie o banco em modo de produção e ajuste as regras
- *     (exemplo em README.md) para permitir leitura pública e escrita
- *     limitada às coleções `stats` e `leaderboard`.
+ * Projeto "teyo-daily-crossword" criado em 2026-12-11 na conta
+ * dmosken2015@gmail.com, plano Spark (gratuito). Firestore em modo de
+ * produção, região southamerica-east1 (São Paulo), regras com leitura
+ * pública e escrita limitada às coleções `stats` e `leaderboard`
+ * (exemplo em README.md).
  *
- * ENQUANTO ESTIVER COM PLACEHOLDER, o site funciona 100% no modo só-local:
- * o progresso fica salvo no navegador de cada visitante e o ranking
- * compartilhado fica oculto. Nada quebra.
+ * Estes valores são a configuração pública do app Web — eles vão para o
+ * navegador de qualquer visitante e não são segredo.
  */
 window.TEYO_FIREBASE_CONFIG = {
-  apiKey: "SUA_API_KEY_AQUI",
-  authDomain: "SEU_PROJETO.firebaseapp.com",
-  projectId: "SEU_PROJETO",
-  storageBucket: "SEU_PROJETO.appspot.com",
-  messagingSenderId: "SEU_SENDER_ID",
-  appId: "SEU_APP_ID"
+  apiKey: "AIzaSyAyaoc7SwQDQ53V6xoLHWoTkGt_6f0N0YY",
+  authDomain: "teyo-daily-crossword.firebaseapp.com",
+  projectId: "teyo-daily-crossword",
+  storageBucket: "teyo-daily-crossword.firebasestorage.app",
+  messagingSenderId: "293325192718",
+  appId: "1:293325192718:web:dc3d69769b5c6cca56065f"
 };
